@@ -26,4 +26,6 @@ std::string handle_command(const std::string& buf) {
 		hm.set(tokens[1], tokens[2]);
 		return "+OK\r\n";
 	}
+	
+	return "-ERR unknown command\r\n";
 }

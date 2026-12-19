@@ -43,7 +43,8 @@ private:
             {
                 if (!ec)
                 {
-                    std::string response = handle_command(std::string(data_));
+                    std::string request(data_, length);
+                    std::string response = handle_command(request);
                     do_write(response, response.length());
                 }
             });
@@ -52,7 +53,7 @@ private:
     void do_write(std::string buffer, std::size_t length)
     {
         auto self(shared_from_this());
-        boost::asio::async_write(socket_, boost::asio::buffer(buffer, length),
+        boost::asio::async_write(socket_, boost::asio::buffer(buffer.c_str(), length),
             [this, self](boost::system::error_code ec, std::size_t /*length*/)
             {
                 if (!ec)
