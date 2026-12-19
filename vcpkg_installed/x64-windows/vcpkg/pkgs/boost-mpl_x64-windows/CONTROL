@@ -1,7 +1,0 @@
-Package: boost-mpl
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-core, boost-headers, boost-predef, boost-preprocessor, boost-static-assert, boost-type-traits, boost-utility
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 75c1b7c63f4dba97a44fe37d41afea869b34ca361c2b0894dc7a2edf0d96d19d
-Description: Boost mpl module

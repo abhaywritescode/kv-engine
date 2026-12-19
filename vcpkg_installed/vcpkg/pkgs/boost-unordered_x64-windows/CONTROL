@@ -1,7 +1,0 @@
-Package: boost-unordered
-Version: 1.89.0
-Depends: boost-assert, boost-cmake, boost-config, boost-container-hash, boost-core, boost-headers, boost-mp11, boost-predef, boost-throw-exception
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 83c0242cf9ca25cade1404fc337c98b652f0898e07c38bb2a6d24c87429e7612
-Description: Boost unordered module

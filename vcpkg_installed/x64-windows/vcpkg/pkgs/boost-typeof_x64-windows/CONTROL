@@ -1,7 +1,0 @@
-Package: boost-typeof
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-headers
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 83a31c35ca2a26911d5b47bda63790596c6494fddb85fda8cd863b4c8994a73a
-Description: Boost typeof module

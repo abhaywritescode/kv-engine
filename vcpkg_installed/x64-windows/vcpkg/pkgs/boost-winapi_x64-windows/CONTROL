@@ -1,7 +1,0 @@
-Package: boost-winapi
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-headers, boost-predef
-Architecture: x64-windows
-Multi-Arch: same
-Abi: ce5abf50a7c8338162d0f88a7bc64bccd84d7061f865bf3a6ee20533ab9f75f9
-Description: Boost winapi module

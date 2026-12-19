@@ -1,7 +1,0 @@
-Package: boost-algorithm
-Version: 1.89.0
-Depends: boost-array, boost-assert, boost-bind, boost-cmake, boost-concept-check, boost-config, boost-core, boost-exception, boost-function, boost-headers, boost-iterator, boost-mpl, boost-range, boost-regex, boost-static-assert, boost-throw-exception, boost-tuple, boost-type-traits, boost-unordered
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 2d79ed41cf30533124ed2d434b13662f7520a53cbb4038cd708608e56b4c74ae
-Description: Boost algorithm module

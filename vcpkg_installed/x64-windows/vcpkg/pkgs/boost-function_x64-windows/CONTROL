@@ -1,7 +1,0 @@
-Package: boost-function
-Version: 1.89.0
-Depends: boost-assert, boost-bind, boost-cmake, boost-config, boost-core, boost-headers, boost-throw-exception
-Architecture: x64-windows
-Multi-Arch: same
-Abi: a23679060608eff95c6a90d3089937315618f111c53a41228b3d6e20da5b57c8
-Description: Boost function module

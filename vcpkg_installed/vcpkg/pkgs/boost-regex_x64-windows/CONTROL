@@ -1,7 +1,0 @@
-Package: boost-regex
-Version: 1.89.0
-Depends: boost-assert, boost-cmake, boost-concept-check, boost-config, boost-core, boost-headers, boost-predef, boost-static-assert, boost-throw-exception, boost-type-traits
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 843931395628a2acf629436a31487a4ffd7e497a5a6f3f30d5ecf5a5587726ef
-Description: Boost regex module

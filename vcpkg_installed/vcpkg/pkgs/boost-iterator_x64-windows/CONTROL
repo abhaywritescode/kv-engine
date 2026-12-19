@@ -1,7 +1,0 @@
-Package: boost-iterator
-Version: 1.89.0
-Depends: boost-cmake, boost-concept-check, boost-config, boost-core, boost-detail, boost-fusion, boost-headers, boost-mp11, boost-mpl, boost-optional, boost-type-traits, boost-utility
-Architecture: x64-windows
-Multi-Arch: same
-Abi: d11f99086f3eb759e3f66dd679d731958ce84f6d2fcefff8bbfd13120133c3f1
-Description: Boost iterator module

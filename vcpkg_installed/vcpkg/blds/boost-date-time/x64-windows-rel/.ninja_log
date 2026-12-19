@@ -1,5 +1,0 @@
-# ninja log v7
-5	61	8194048560725573	libs/date_time/CMakeFiles/boost_date_time.dir/src/gregorian/greg_month.cpp.obj	d5fad60eb367cf54
-64	174	8194048562229074	stage/bin/boost_date_time-vc143-mt-x64-1_89.dll	925f2b659ef9cb83
-64	174	8194048562229074	stage/lib/boost_date_time-vc143-mt-x64-1_89.lib	925f2b659ef9cb83
-174	426	8194048562414311	CMakeFiles/install.util	16d1e3e64a39b50a

@@ -1,7 +1,0 @@
-Package: boost-numeric-conversion
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-conversion, boost-core, boost-headers, boost-mpl, boost-preprocessor, boost-throw-exception, boost-type-traits
-Architecture: x64-windows
-Multi-Arch: same
-Abi: e13e4d289762e06a49eedd3982e8db0c1774aa114dcb6db2e2cea10ecaa33bd0
-Description: Boost numeric_conversion module

@@ -1,7 +1,0 @@
-Package: boost-smart-ptr
-Version: 1.89.0
-Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-throw-exception
-Architecture: x64-windows
-Multi-Arch: same
-Abi: e862543f22108fd7dd7d33a9158a40af2bb6373f24215ea437d7847a56dacad9
-Description: Boost smart_ptr module

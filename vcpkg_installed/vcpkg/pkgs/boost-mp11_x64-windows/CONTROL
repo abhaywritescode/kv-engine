@@ -1,7 +1,0 @@
-Package: boost-mp11
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-headers
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 5a29111755c89539dacddd7b1e25beba93c8f9600c3362d9900f9e6aecfbdd3a
-Description: Boost mp11 module

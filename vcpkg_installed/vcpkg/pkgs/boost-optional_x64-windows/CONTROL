@@ -1,7 +1,0 @@
-Package: boost-optional
-Version: 1.89.0
-Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-throw-exception, boost-type-traits
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 438f507209eb1e4839f75de7d9df820f257f6d00b5083460248f2c539cbefc77
-Description: Boost optional module

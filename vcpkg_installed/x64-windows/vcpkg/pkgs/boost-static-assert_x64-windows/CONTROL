@@ -1,7 +1,0 @@
-Package: boost-static-assert
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-headers
-Architecture: x64-windows
-Multi-Arch: same
-Abi: e6513946f4dd921a32deedd52a413d682cf40f8e6390c3256bb98cf6d0c3e985
-Description: Boost static_assert module

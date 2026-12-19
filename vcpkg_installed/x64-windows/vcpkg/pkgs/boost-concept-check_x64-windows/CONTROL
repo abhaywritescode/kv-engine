@@ -1,7 +1,0 @@
-Package: boost-concept-check
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-headers, boost-preprocessor, boost-static-assert, boost-type-traits
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 5580a1e6c583b322b5c6f22d715d714a86b67cd8bc4f0d926e7e258bfc57563b
-Description: Boost concept_check module

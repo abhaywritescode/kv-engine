@@ -1,7 +1,0 @@
-Package: boost-date-time
-Version: 1.89.0
-Depends: boost-algorithm, boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-io, boost-lexical-cast, boost-numeric-conversion, boost-range, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-tokenizer, boost-type-traits, boost-utility, boost-winapi
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 72e38cef8e2b8ea343c1dab79803930c88da2ff92e1a7a0f9c288f4f7db12eb4
-Description: Boost date_time module

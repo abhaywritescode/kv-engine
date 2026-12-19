@@ -1,7 +1,0 @@
-Package: boost-fusion
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-container-hash, boost-core, boost-function-types, boost-functional, boost-headers, boost-mpl, boost-preprocessor, boost-static-assert, boost-tuple, boost-type-traits, boost-typeof, boost-utility
-Architecture: x64-windows
-Multi-Arch: same
-Abi: e593ce8c5c24b5427503df1fdffd6416c611d41f3b23daf1b97d41ca24f48280
-Description: Boost fusion module

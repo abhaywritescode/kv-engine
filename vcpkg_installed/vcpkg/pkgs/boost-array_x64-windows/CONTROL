@@ -1,7 +1,0 @@
-Package: boost-array
-Version: 1.89.0
-Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-static-assert, boost-throw-exception
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 97dcf71fafaf2192dee8ad62e1594368b21eb04d4418f1f7dec83e65ad0035af
-Description: Boost array module

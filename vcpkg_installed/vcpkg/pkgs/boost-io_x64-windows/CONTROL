@@ -1,7 +1,0 @@
-Package: boost-io
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-headers
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 14be3dc839c552ae84351d9825762c234833081d4d5a2f06f50e9a2d9fea0c44
-Description: Boost io module

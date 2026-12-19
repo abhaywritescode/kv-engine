@@ -1,7 +1,0 @@
-Package: boost-exception
-Version: 1.89.0
-Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-smart-ptr, boost-throw-exception, boost-tuple, boost-type-traits
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 8767a35517ee28b8a4b04d2c98cc3d7bbef65b8e1569c68f204f3d358616eb4a
-Description: Boost exception module

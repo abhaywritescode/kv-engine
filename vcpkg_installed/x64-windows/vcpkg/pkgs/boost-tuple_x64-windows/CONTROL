@@ -1,7 +1,0 @@
-Package: boost-tuple
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-core, boost-headers, boost-static-assert, boost-type-traits
-Architecture: x64-windows
-Multi-Arch: same
-Abi: fd7cc7c5a3cea9044d3d0beda8e87000eea60975563a42e2456544fd54d0c533
-Description: Boost tuple module

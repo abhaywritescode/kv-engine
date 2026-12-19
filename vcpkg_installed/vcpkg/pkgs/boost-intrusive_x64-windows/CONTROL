@@ -1,7 +1,0 @@
-Package: boost-intrusive
-Version: 1.89.0
-Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-move
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 78e128de46f7b06f90709011b4dc48f0885174d645ff0b577452965f756b994a
-Description: Boost intrusive module

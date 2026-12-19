@@ -1,7 +1,0 @@
-Package: boost-lexical-cast
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-container, boost-core, boost-headers, boost-throw-exception, boost-type-traits
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 236c90ac514f5eec74b88384a0e2fba2bb68de3d8697f4ff27fadacdf3cc55da
-Description: Boost lexical_cast module

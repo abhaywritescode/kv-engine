@@ -1,6 +1,0 @@
-Package: boost-uninstall
-Version: 1.89.0
-Architecture: x64-windows
-Multi-Arch: same
-Abi: d792394d0249531483bb47e8cf03e021c3d5957dbb4d821b8a6a1580b36d27d0
-Description: Internal vcpkg port used to uninstall Boost

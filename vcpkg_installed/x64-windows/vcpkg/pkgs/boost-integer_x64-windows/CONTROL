@@ -1,7 +1,0 @@
-Package: boost-integer
-Version: 1.89.0
-Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-static-assert, boost-throw-exception, boost-type-traits
-Architecture: x64-windows
-Multi-Arch: same
-Abi: af98d9f3a810e150f7459930e291fa22252781d97a6cc914a9bc89976223308f
-Description: Boost integer module

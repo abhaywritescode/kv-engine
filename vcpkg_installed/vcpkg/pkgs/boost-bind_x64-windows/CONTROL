@@ -1,7 +1,0 @@
-Package: boost-bind
-Version: 1.89.0
-Depends: boost-cmake, boost-config, boost-core, boost-headers
-Architecture: x64-windows
-Multi-Arch: same
-Abi: a24d50ce7fb48ecf79c70ab8fc2f74612072862d92f373a6adaa087ee78b262a
-Description: Boost bind module

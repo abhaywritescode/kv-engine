@@ -1,7 +1,0 @@
-Package: boost-align
-Version: 1.89.0
-Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-static-assert
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 1481986aec674bb86f6986354c14219ac1f753e917d504c3e9e5d843450028c3
-Description: Boost align module

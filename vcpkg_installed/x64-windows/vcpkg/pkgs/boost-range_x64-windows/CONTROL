@@ -1,7 +1,0 @@
-Package: boost-range
-Version: 1.89.0
-Depends: boost-array, boost-assert, boost-cmake, boost-concept-check, boost-config, boost-container-hash, boost-conversion, boost-core, boost-detail, boost-headers, boost-iterator, boost-mpl, boost-optional, boost-preprocessor, boost-regex, boost-static-assert, boost-tuple, boost-type-traits, boost-utility
-Architecture: x64-windows
-Multi-Arch: same
-Abi: e40274d5f0ec7dd9064d43fb01773d14f87d6b70c8a6589f5788811244cb4b31
-Description: Boost range module

@@ -1,7 +1,0 @@
-Package: boost-cmake
-Version: 1.89.0
-Depends: boost-uninstall, vcpkg-boost
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 26f8327f2ec134cc29a19cb29a1bc20bd454f25419667880a91fbced3585ffb3
-Description: Boost cmake module
