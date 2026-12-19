@@ -1,0 +1,7 @@
+Package: boost-conversion
+Version: 1.89.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-smart-ptr, boost-throw-exception
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c0baf268e01903160e8b92b45869c25ea292feee8f78a0202dabde7c888e84f9
+Description: Boost conversion module

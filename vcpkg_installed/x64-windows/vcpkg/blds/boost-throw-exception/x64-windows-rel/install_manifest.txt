@@ -1,0 +1,5 @@
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-throw-exception_x64-windows/include/boost/exception/exception.hpp
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-throw-exception_x64-windows/include/boost/throw_exception.hpp
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-throw-exception_x64-windows/lib/cmake/boost_throw_exception-1.89.0/boost_throw_exception-targets.cmake
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-throw-exception_x64-windows/lib/cmake/boost_throw_exception-1.89.0/boost_throw_exception-config.cmake
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-throw-exception_x64-windows/lib/cmake/boost_throw_exception-1.89.0/boost_throw_exception-config-version.cmake

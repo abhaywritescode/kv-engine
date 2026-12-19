@@ -1,0 +1,7 @@
+Package: boost-container
+Version: 1.89.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-intrusive, boost-move
+Architecture: x64-windows
+Multi-Arch: same
+Abi: c113e731125f5e40b161209ca391bdcfc1b2e81a87c74a2d041118643588ef2c
+Description: Boost container module

@@ -1,0 +1,22 @@
+Package: boost-asio
+Version: 1.89.0
+Depends: boost-align, boost-assert, boost-cmake, boost-config, boost-headers, boost-system, boost-throw-exception
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 784b6a8b8bcb6fcf1871fd599dcbdc23c1c92f54bdd99c9a0d4b1d378045e779
+Description: Boost asio module
+Default-Features: deadline-timer, spawn
+
+Package: boost-asio
+Feature: deadline-timer
+Depends: boost-date-time
+Architecture: x64-windows
+Multi-Arch: same
+Description: Build with deadline_timer support
+
+Package: boost-asio
+Feature: spawn
+Depends: boost-context
+Architecture: x64-windows
+Multi-Arch: same
+Description: Build with spawn (stackful coroutines) support

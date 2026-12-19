@@ -1,0 +1,6 @@
+Package: vcpkg-boost
+Version: 2025-03-29
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 272bc00dbd4316addeed8ed39bc0802109a5cbffdc673dd1ee1cb41076848797

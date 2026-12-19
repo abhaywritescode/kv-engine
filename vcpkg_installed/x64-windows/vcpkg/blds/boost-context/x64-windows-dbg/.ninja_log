@@ -1,0 +1,9 @@
+# ninja log v7
+4	28	8194058349334032	libs/context/CMakeFiles/boost_context.dir/src/asm/make_x86_64_ms_pe_masm.asm.obj	f4de9a7a7c195249
+9	30	8194058349374016	libs/context/CMakeFiles/boost_context.dir/src/asm/jump_x86_64_ms_pe_masm.asm.obj	28c2ca6a1ae72859
+13	30	8194058349419264	libs/context/CMakeFiles/boost_context.dir/src/asm/ontop_x86_64_ms_pe_masm.asm.obj	871778ca8dc1bc94
+19	90	8194058349464553	libs/context/CMakeFiles/boost_context.dir/src/fcontext.cpp.obj	95bd74ca37daf2a
+25	406	8194058349530606	libs/context/CMakeFiles/boost_context.dir/src/windows/stack_traits.cpp.obj	449e1404c05c6944
+406	685	8194058355931278	stage/bin/boost_context-vc143-mt-gd-x64-1_89.dll	40f1eb808d39ac51
+406	685	8194058355931278	stage/lib/boost_context-vc143-mt-gd-x64-1_89.lib	40f1eb808d39ac51
+686	1242	8194058356141334	CMakeFiles/install.util	dedeb8fa81987f0

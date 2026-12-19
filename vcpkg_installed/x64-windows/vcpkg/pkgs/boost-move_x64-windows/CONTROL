@@ -1,0 +1,7 @@
+Package: boost-move
+Version: 1.89.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4b18d2165a1ac9dc19dc00239af9a8c9cbb3f21eaf31860edd013eefacce6701
+Description: Boost move module

@@ -1,0 +1,5 @@
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/include/boost/variant2/variant.hpp
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/include/boost/variant2.hpp
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/lib/cmake/boost_variant2-1.89.0/boost_variant2-targets.cmake
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/lib/cmake/boost_variant2-1.89.0/boost_variant2-config.cmake
+C:/Users/user/source/repos/KVEngine/vcpkg_installed/x64-windows/vcpkg/pkgs/boost-variant2_x64-windows/lib/cmake/boost_variant2-1.89.0/boost_variant2-config-version.cmake

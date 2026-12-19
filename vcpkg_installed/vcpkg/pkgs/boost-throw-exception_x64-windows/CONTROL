@@ -1,0 +1,7 @@
+Package: boost-throw-exception
+Version: 1.89.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: ec31ddfa1dcdfc69b7cb8ce88472b497cded3e451706af11a256b1902ed9a747
+Description: Boost throw_exception module

@@ -1,0 +1,7 @@
+Package: boost-preprocessor
+Version: 1.89.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 5fa1fa85de1e11a010d2a09c13892215742b6217577443ca719f00d218ab9f09
+Description: Boost preprocessor module

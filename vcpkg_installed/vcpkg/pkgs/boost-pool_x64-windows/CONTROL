@@ -1,0 +1,7 @@
+Package: boost-pool
+Version: 1.89.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-integer, boost-throw-exception, boost-type-traits, boost-winapi
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 142d3bb9cfe1b041fa1898d8e9ec630ccb3399b5fc0f671dcbeb215188d25bc3
+Description: Boost pool module

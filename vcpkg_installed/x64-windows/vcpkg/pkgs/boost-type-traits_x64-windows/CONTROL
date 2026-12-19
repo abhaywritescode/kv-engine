@@ -1,0 +1,7 @@
+Package: boost-type-traits
+Version: 1.89.0
+Depends: boost-cmake, boost-config, boost-headers, boost-static-assert
+Architecture: x64-windows
+Multi-Arch: same
+Abi: d93184a25bf555bd34d944e5c9e70221cb404fcf7ea7ad180c05bdc03d19ebbf
+Description: Boost type_traits module

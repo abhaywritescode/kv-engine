@@ -1,0 +1,7 @@
+Package: boost-tokenizer
+Version: 1.89.0
+Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-iterator, boost-throw-exception, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 9c52bf2f7424a23d9a5cdc66aad5882b066844ca6996da1f3a3612575aed1024
+Description: Boost tokenizer module

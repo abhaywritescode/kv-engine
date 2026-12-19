@@ -1,0 +1,7 @@
+Package: boost-variant2
+Version: 1.89.0
+Depends: boost-assert, boost-cmake, boost-config, boost-headers, boost-mp11
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6e90a3cbf3282d8173a3afbff2060cd18680521a223070e8b557c89bf9036a80
+Description: Boost variant2 module

@@ -1,0 +1,7 @@
+Package: boost-context
+Version: 1.89.0
+Depends: boost-assert, boost-cmake, boost-config, boost-core, boost-headers, boost-mp11, boost-pool, boost-predef, boost-smart-ptr
+Architecture: x64-windows
+Multi-Arch: same
+Abi: ad60653877f5fc6ce2ba37f5cbd36c18a1e88bc0d08440ba1c9e31a548b93e7d
+Description: Boost context module

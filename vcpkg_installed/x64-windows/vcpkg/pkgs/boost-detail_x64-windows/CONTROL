@@ -1,0 +1,7 @@
+Package: boost-detail
+Version: 1.89.0
+Depends: boost-cmake, boost-config, boost-core, boost-headers, boost-preprocessor, boost-static-assert, boost-type-traits
+Architecture: x64-windows
+Multi-Arch: same
+Abi: d4f8a34fce1a70898967d351ef30b8a330f22d1ab43727a6e33a24f1cfe5ee1e
+Description: Boost detail module
