@@ -8,8 +8,7 @@
 HashMap hm;
 
 std::string handle_command(const std::string& buf) {
-	Parser p(buf);
-	auto tokens = p.getParsed();
+	std::vector<std::string> tokens = parse(buf);
 	bool found;
 
 	if (tokens.empty()) {

@@ -43,9 +43,11 @@ private:
             {
                 if (!ec)
                 {
-                    std::string request(data_, length);
-                    std::string response = handle_command(request);
-                    do_write(response, response.length());
+                    pool.execute([this, self, length] {
+                        std::string request(data_, length);
+                        std::string response = handle_command(request);
+                        do_write(response, response.length());
+                    });
                 }
             });
     }
