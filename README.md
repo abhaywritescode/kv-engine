@@ -47,30 +47,30 @@ KV Engine is designed for low-latency, concurrent key-value operations over TCP 
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/abhaywritescode/kv-engine.git](https://github.com/abhaywritescode/kv-engine.git)
+git clone https://github.com/abhaywritescode/kv-engine.git
 cd kv-engine
 ```
 
 ### 2. Install Dependencies via vcpkg
 
 ```bash
-vcpkg install boost-asio
 vcpkg integrate install
 ```
 
 ### 3. Build & Run
 
 1. Open the `.sln` solution file in **Visual Studio 2022**.
-2. Select your target configuration (`Debug` or `Release`) and platform (`x64`).
-3. Ensure the C++ Language Standard is set to **ISO C++14 Standard (`/std:c++14`)** in Project Properties.
-4. Build and run the project (`Ctrl + F5`).
+2. Verify **Use Vcpkg Manifest** is set to **Yes** under **Project Properties → Configuration Properties → vcpkg**.
+3. Verify the C++ Language Standard is set to **ISO C++14 Standard (`/std:c++14`)** under **C/C++ → Language**.
+4. Select your target configuration (`Debug` or `Release`) and platform (`x64`).
+5. Build and run the project (`Ctrl + F5`) — vcpkg will automatically resolve and install `boost-asio` from `vcpkg.json` during the build.
 
 ### 4. Testing with Python
 
 Install the official Redis Python client:
 
 ```bash
-pip install redis
+pip install redis[hiredis]
 ```
 
 Run the following script while the server is active on port `6379`:
