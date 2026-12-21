@@ -137,6 +137,7 @@
     <ClInclude Include="Handler.h" />
     <ClInclude Include="HashMap.h" />
     <ClInclude Include="Parser.h" />
+    <ClInclude Include="Serializer.h" />
     <ClInclude Include="Server.h" />
     <ClInclude Include="ThreadPool.h" />
   </ItemGroup>

@@ -3,13 +3,24 @@
 #include <unordered_map>
 #include <string>
 #include <mutex>
+#include <thread>
+#include <chrono>
+#include "Serializer.h"
 
-class HashMap {
+class HashMap : public Serializer {
 private:
 	std::unordered_map<std::string, std::string> map;
 	std::mutex mtx;
 
 public:
+	HashMap() {
+		try {
+			map = deserialize();
+		} catch (const std::runtime_error& e) {
+			std::cerr << "Error deserializing map: " << e.what() << "\n";
+		}
+	}
+
 	void set(const std::string& key, const std::string& value) {
 		std::unique_lock<std::mutex> lock(mtx);
 		map[key] = value;
