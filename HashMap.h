@@ -30,4 +30,10 @@ public:
 		lock.unlock();
 		return value;
 	}
+
+	void del(const std::string& key) {
+		std::unique_lock<std::mutex> lock(mtx);
+		map.erase(key);
+		lock.unlock();
+	}
 };

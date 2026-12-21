@@ -3,7 +3,6 @@
 #include <string>
 #include <vector>
 
-
 std::vector<std::string> parse(const std::string& buf) {
 	std::string delimeter = "\r\n";
 	std::vector<std::string> tokens;
