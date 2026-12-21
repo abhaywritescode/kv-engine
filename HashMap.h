@@ -19,6 +19,16 @@ public:
 		} catch (const std::runtime_error& e) {
 			std::cerr << "Error deserializing map: " << e.what() << "\n";
 		}
+
+		std::thread([this]() {
+			while (true) {
+				std::this_thread::sleep_for(std::chrono::seconds(10));
+
+				std::unique_lock<std::mutex> lock(mtx);
+				serialize(map);
+				lock.unlock();
+			}
+		}).detach();
 	}
 
 	void set(const std::string& key, const std::string& value) {

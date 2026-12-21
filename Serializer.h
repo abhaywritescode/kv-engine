@@ -8,8 +8,8 @@
 
 class Serializer {
 public:
-	void serialize(const std::unordered_map<std::string, std::string> map) {
-		std::ofstream out(SNAPSHOT_FILE_NAME);
+	void serialize(const std::unordered_map<std::string, std::string>& map) {
+		std::ofstream out(SNAPSHOT_FILE_PATH, std::ios::binary);
 		if (!out) {
 			throw std::runtime_error("Failed to open file.");
 		}
@@ -34,13 +34,14 @@ public:
 
 	std::unordered_map<std::string, std::string> deserialize() {
 		std::unordered_map<std::string, std::string> map;
-		std::ifstream in(SNAPSHOT_FILE_NAME);
+		std::ifstream in(SNAPSHOT_FILE_PATH, std::ios::binary);
 		if (!in) {
 			throw std::runtime_error("Failed to open file.");
 		}
 
 		size_t mapSize;
 		in.read(reinterpret_cast<char*>(&mapSize), sizeof(mapSize));
+		map.reserve(mapSize);
 
 		for (size_t i = 0; i < mapSize; i++) {
 			size_t keyLen;
